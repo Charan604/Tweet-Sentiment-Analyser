@@ -12,7 +12,7 @@ class SentimentAnalysis:
     def DownloadData(self):
         # authenticating
         consumerKey = 'your key here'
-        consumerSecret = 'your key here'
+        consumerSecret = 'your key ththhere'
         accessToken = 'your key here'
         accessTokenSecret = 'your key here'
         auth = tweepy.OAuthHandler(consumerKey, consumerSecret)
